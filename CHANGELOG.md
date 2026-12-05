@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- *deps(deps)*: bump apalis from 1.2.0 to 1.3.0 ([#92](https://github.com/apalis-dev/apalis-cron/pull/92))
 ## [1.2.0](https://github.com/apalis-dev/apalis-cron/releases/tag/v1.2.0)
 
 - *deps(deps)*: bump apalis-sqlite from 1.0.0 to 1.1.0 ([#83](https://github.com/apalis-dev/apalis-cron/pull/83))
