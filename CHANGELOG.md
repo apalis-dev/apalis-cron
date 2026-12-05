@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- *deps(deps)*: bump apalis-workflow from 1.2.0 to 1.3.0 ([#90](https://github.com/apalis-dev/apalis-cron/pull/90))
 - *deps(deps)*: bump apalis from 1.2.0 to 1.3.0 ([#92](https://github.com/apalis-dev/apalis-cron/pull/92))
 - *deps(deps)*: bump apalis-file-storage from 1.2.0 to 1.3.0 ([#89](https://github.com/apalis-dev/apalis-cron/pull/89))
 
