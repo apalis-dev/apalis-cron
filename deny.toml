@@ -5,6 +5,8 @@ unmaintained = "all"
 ignore = [
     # TODO(geofmureithi): track sqlx & apalis-cron
     "RUSTSEC-2026-0459",
+    "RUSTSEC-2026-0543", # chrono-tz is unmaintained, but we don't use it directly
+    "RUSTSEC-2026-0555", # chrono-tz is unmaintained, but we don't use it directly
 ]
 
 [licenses]
