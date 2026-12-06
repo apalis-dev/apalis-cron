@@ -433,7 +433,7 @@ version = "0.11.0"
 criteria = "safe-to-run"
 
 [[exemptions.memchr]]
-version = "2.8.3"
+version = "2.8.4"
 criteria = "safe-to-deploy"
 
 [[exemptions.mio]]
@@ -665,7 +665,7 @@ version = "2.0.1"
 criteria = "safe-to-deploy"
 
 [[exemptions.signal-hook-registry]]
-version = "1.4.8"
+version = "1.4.9"
 criteria = "safe-to-run"
 
 [[exemptions.siphasher]]
@@ -737,7 +737,7 @@ version = "3.0.10"
 criteria = "safe-to-deploy"
 
 [[exemptions.sync_wrapper]]
-version = "1.0.2"
+version = "1.0.3"
 criteria = "safe-to-run"
 
 [[exemptions.synstructure]]
