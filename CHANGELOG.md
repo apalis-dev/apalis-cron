@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- *deps(deps)*: bump serde from 1.0.229 to 1.0.230 ([#94](https://github.com/apalis-dev/apalis-cron/pull/94))
 ## [1.3.0](https://github.com/apalis-dev/apalis-cron/releases/tag/v1.3.0)
 
 - *deps(deps)*: bump apalis-workflow from 1.2.0 to 1.3.0 ([#90](https://github.com/apalis-dev/apalis-cron/pull/90))
