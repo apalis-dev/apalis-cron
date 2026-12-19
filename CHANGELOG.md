@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- *deps(deps)*: bump tracing-subscriber from 0.3.23 to 0.3.24 ([#98](https://github.com/apalis-dev/apalis-cron/pull/98))
 ## [1.4.0](https://github.com/apalis-dev/apalis-cron/releases/tag/v1.4.0)
 
 - *deps(deps)*: bump serde from 1.0.229 to 1.0.230 ([#94](https://github.com/apalis-dev/apalis-cron/pull/94))
