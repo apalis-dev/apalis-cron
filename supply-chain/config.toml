@@ -17,27 +17,27 @@ version = "0.1.7"
 criteria = "safe-to-deploy"
 
 [[exemptions.apalis]]
-version = "1.4.0"
+version = "1.5.0"
 criteria = "safe-to-run"
 
 [[exemptions.apalis-codec]]
-version = "1.4.0"
+version = "1.5.0"
 criteria = "safe-to-run"
 
 [[exemptions.apalis-core]]
-version = "1.4.0"
+version = "1.5.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.apalis-file-storage]]
-version = "1.4.0"
+version = "1.5.0"
 criteria = "safe-to-run"
 
 [[exemptions.apalis-sqlite]]
-version = "1.2.0"
+version = "1.4.0"
 criteria = "safe-to-run"
 
 [[exemptions.apalis-workflow]]
-version = "1.4.0"
+version = "1.5.0"
 criteria = "safe-to-run"
 
 [[exemptions.atoi]]
@@ -45,7 +45,7 @@ version = "2.0.0"
 criteria = "safe-to-run"
 
 [[exemptions.autocfg]]
-version = "1.5.1"
+version = "1.5.2"
 criteria = "safe-to-deploy"
 
 [[exemptions.base64]]
@@ -57,7 +57,7 @@ version = "2.13.2"
 criteria = "safe-to-deploy"
 
 [[exemptions.block-buffer]]
-version = "0.12.2"
+version = "0.12.3"
 criteria = "safe-to-run"
 
 [[exemptions.bumpalo]]
@@ -73,7 +73,7 @@ version = "1.12.2"
 criteria = "safe-to-run"
 
 [[exemptions.cc]]
-version = "1.14.0"
+version = "1.15.0"
 criteria = "safe-to-deploy"
 
 [[exemptions.cfg-if]]
@@ -393,7 +393,7 @@ version = "1.5.1"
 criteria = "safe-to-run"
 
 [[exemptions.libc]]
-version = "0.2.191"
+version = "0.2.192"
 criteria = "safe-to-deploy"
 
 [[exemptions.libredox]]
@@ -677,7 +677,7 @@ version = "0.4.12"
 criteria = "safe-to-deploy"
 
 [[exemptions.smallvec]]
-version = "1.16.6"
+version = "1.16.7"
 criteria = "safe-to-deploy"
 
 [[exemptions.socket2]]
@@ -797,7 +797,7 @@ version = "0.3.3"
 criteria = "safe-to-deploy"
 
 [[exemptions.tracing]]
-version = "0.1.44"
+version = "0.1.45"
 criteria = "safe-to-deploy"
 
 [[exemptions.tracing-attributes]]
@@ -813,7 +813,7 @@ version = "0.2.0"
 criteria = "safe-to-run"
 
 [[exemptions.tracing-subscriber]]
-version = "0.3.23"
+version = "0.3.24"
 criteria = "safe-to-run"
 
 [[exemptions.typenum]]
